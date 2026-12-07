@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10091d">
+
+<title>AJJRA SOCIAL</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<style>
+:root {
+  --bg:#0d0914;
+  --panel:#171021;
+  --purple:#9b5cff;
+  --text:#f7f1ff;
+  --muted:#b6a9c7;
+  --line:#342443;
+}
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  background:radial-gradient(circle at 20% 0,#291443 0,transparent 35%),var(--bg);
+  color:var(--text);
+  font:15px system-ui,Arial,sans-serif;
+}
+
+button,input,textarea { font:inherit; }
+
+button {
+  cursor:pointer;
+  border:0;
+  border-radius:12px;
+  padding:11px 15px;
+  background:linear-gradient(100deg,#873cff,#c04fff);
+  color:white;
+  font-weight:700;
+}
+
+.secondary {
+  background:#30213f;
+  border:1px solid var(--line);
+}
+
+.top {
+  position:sticky;
+  top:0;
+  z-index:3;
+  background:#100b19ed;
+  border-bottom:1px solid var(--line);
+  padding:13px 18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.brand {
+  font-size:23px;
+  font-weight:900;
+}
+
+.brand span { color:#bd83ff; }
+
+.tag {
+  font-size:11px;
+  color:var(--muted);
+}
+
+.wrap {
+  max-width:1050px;
+  margin:22px auto;
+  padding:0 14px;
+}
+
+.auth,.card {
+  background:linear-gradient(145deg,#1b1226,#130e1c);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:18px;
+  box-shadow:0 12px 40px #0004;
+}
+
+.auth {
+  max-width:460px;
